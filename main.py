@@ -6,6 +6,7 @@ print("hello world")
 #push( git push origin main/master )
 #for first time pushing (git remote add origin <repo_url>)
 #after that git push -u origin main/master
+#to clone repo >> git clone <repo_url>
 
 
 print("next commit test")
