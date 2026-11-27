@@ -4,3 +4,17 @@ print("hello world")
 #add stage(Verify) git add -A or git add .
 #version or comit >> git commit -m "message"
 #push( git push origin main/master )
+#for first time pushing (git remote add origin <repo_url>)
+#after that git push -u origin main/master
+
+
+print("next commit test")
+print("next commit test")
+print("next commit test")
+print("next commit test")
+print("next commit test")
+
+print("next commit test")
+print("next commit test")
+print("next commit test")
+print("next commit test")
